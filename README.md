@@ -8,7 +8,7 @@ Agent skills I build and use: each folder is one skill, with its own `SKILL.md` 
 
 ## Using a skill
 
-Zip a skill's folder (or download its `.skill` file from the releases) and add it to Claude as a custom skill. Claude
+Download or clone this repo, zip a skill's folder, and add it to Claude as a custom skill. Claude
 reads the skill's `SKILL.md` when a request fits its description.
 
 ## License

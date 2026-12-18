@@ -40,8 +40,7 @@ Check each font's license (OFL and Apache fonts allow this). The script ships no
 
 ## Install
 
-Zip this `iphone-homescreen-widget-design` folder (or download `iphone-homescreen-widget-design.skill` from the releases) and add it to Claude as a
-custom skill. Then ask for a widget with a look, for example "a playing card widget that says today is your
+Download or clone this repo, zip this `iphone-homescreen-widget-design` folder, and add it to Claude as a custom skill. Then ask for a widget with a look, for example "a playing card widget that says today is your
 lucky day in Homemade Apple", and Claude uses this skill alongside the widget builder.
 
 ## Notes
