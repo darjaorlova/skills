@@ -7,6 +7,8 @@ tap paging, all within the widget runtime's limits.
 It is a companion to Anthropic's built-in `iphone-widget-builder` skill, which handles building, checking and
 publishing. This skill adds the art direction.
 
+The story behind it: [Wdym no glow? Making Claude's iOS widgets pretty.](https://dariadroid.substack.com/p/wdym-no-glow-making-claudes-ios-widgets)
+
 ## What's inside
 
 | File | What it does |
@@ -30,7 +32,8 @@ python3 scripts/font_to_paths.py homemade-apple-latin-400-normal.woff \
 SCRIPT.draw(["today is your", "lucky day"], 34, "#E58AB4", "today is your lucky day")   // a ZStack of Paths
 ```
 
-Check each font's license (OFL and Apache fonts allow this). The script ships no fonts.
+Check each font's license (OFL and Apache fonts allow this). Homemade Apple by Font Diner is Apache License 2.0. The
+script ships no fonts.
 
 ## Requirements
 
